@@ -1,0 +1,5 @@
+model,ranking,brier,ranking_low,ranking_high
+Group curve only,0.6186,0.1126,0.5391,0.6923
+Model without the reading,0.6216,0.1115,0.531,0.7029
+Model with the reading,0.8044,0.0747,0.7583,0.8511
+Survival forest with the reading,0.794,0.0807,0.7444,0.8428

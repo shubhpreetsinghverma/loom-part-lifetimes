@@ -1,0 +1,7 @@
+part,supplier,parts,failed,unfinished,middle_life,low,high,middle_life_failed_only,average_failed_only,if_9_rows_removed,if_planned_counted_as_failed
+Both,Rudrani,287,249,38,118.0,109.0,130.0,113.0,127.3815,118.0,118.0
+Both,Suvarna,423,333,90,181.0,172.0,195.0,163.0,181.1802,181.0,178.0
+Picker,Rudrani,167,151,16,105.0,96.0,116.0,99.0,110.6093,103.0,105.0
+Picker,Suvarna,236,199,37,168.0,150.0,177.0,157.0,164.3367,168.0,165.0
+Shuttle box,Rudrani,120,98,22,159.0,130.0,181.0,144.0,153.2245,159.0,158.0
+Shuttle box,Suvarna,187,134,53,219.0,192.0,249.0,181.0,206.194,219.0,205.0

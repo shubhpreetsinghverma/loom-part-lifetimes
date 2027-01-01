@@ -1,0 +1,36 @@
+{
+  "cox_assumption_p": {
+    "rudrani": 0.0395103810881206,
+    "shuttle_box": 0.1408281704319386,
+    "speed": 0.5874134606244644,
+    "humidity_10": 0.5453115592105534,
+    "vibration": 2.7446447109383758e-30
+  },
+  "gain_from_reading_range": [
+    0.10481760204886427,
+    0.2709691863672848
+  ],
+  "ranking_on_the_day_of_fitting": 0.6100871313672922,
+  "train_parts": 549,
+  "train_failed": 432,
+  "endings_hidden_from_training": 76,
+  "test_parts": 161,
+  "test_past_day_10": 151,
+  "test_failed": 82,
+  "reading_effect_low_and_high": {
+    "below the median": 0.5912217311579618,
+    "above the median": 0.3050473602654951
+  },
+  "largest_gap_in_fit_check": 0.025030959781176643,
+  "board_weeks": {
+    "Picker, Rudrani": 10,
+    "Picker, Suvarna": 12,
+    "Shuttle box, Rudrani": 15,
+    "Shuttle box, Suvarna": 21
+  },
+  "high_reading": 2.5,
+  "change_high_after_weeks": 3,
+  "saved_by_reading_inr": 165159.0,
+  "saved_for_each_reading_inr": 490.6538724339741,
+  "last_day": "2026-11-29"
+}

@@ -1,0 +1,5 @@
+part,supplier,best_age,range_low,range_high,flat_from,flat_to,raw_km_best_age,weibull_best_age,board_weeks,cost_at_board_age,cost_per_day,cost_60,cost_90,cost_120,extra_if_30_days_early_%,extra_if_30_days_late_%,cost_if_never_planned,weibull_shape
+Picker,Rudrani,67,40,72,49,73,67,63,9,49.0114,48.0206,50.3449,58.4047,68.0366,21.3475,28.718,82.4446,2.2155
+Picker,Suvarna,85,59,126,63,126,85,93,13,31.627,31.1637,33.6322,31.5612,33.8306,13.7619,5.9171,55.1272,2.6162
+Shuttle box,Rudrani,87,73,212,69,107,87,117,13,69.9938,69.4295,82.0927,69.5681,75.4828,24.1612,10.6693,88.5204,2.2183
+Shuttle box,Suvarna,147,127,294,118,300,147,187,21,50.6495,50.6495,81.364,63.0042,55.2128,10.375,5.7233,61.0088,1.8735
