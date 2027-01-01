@@ -1,0 +1,6 @@
+policy,planned_changes,failures,cost_inr,failure_cost_inr,planned_cost_inr,busiest_week,saving_%,saving_low_%,saving_high_%,broken_looms_kept_waiting
+What really happened,11.0,150.0,1774300.0,1737700.0,36600.0,7,,,,
+No planned changes,0.0,153.7,1785464.7,1785464.7,0.0,9,-0.6,-3.7,2.1,0.0
+Simple age rule,240.1,66.6,1459325.7,820817.7,638508.0,12,17.8,8.5,24.8,0.0
+Age rule + day-10 reading,296.5,40.1,1294166.7,521096.7,773070.0,12,27.1,19.8,32.8,0.0
+Model rule,277.9,33.2,1161479.0,409333.0,752146.0,12,34.5,27.4,40.6,0.0
