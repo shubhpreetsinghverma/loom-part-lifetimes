@@ -74,4 +74,4 @@ pytest -q
 | `internship_report.pdf`, `slides.pdf`, `viva_answers.md` | My internship report, slides and viva answers |
 | `data/`, `docs/` | The kit from Torodo, unchanged |
 
-All data is synthetic. Do not use this model for safety decisions about real machines. I worked with Claude, an AI assistant, on the code, the analysis and the text.
+All data is synthetic. Do not use this model for safety decisions about real machines. I worked with Claude, an AI assistant, on the code, and brainstorming.
